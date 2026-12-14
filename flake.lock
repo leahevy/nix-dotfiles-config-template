@@ -154,11 +154,11 @@
         "treefmt-nix": "treefmt-nix"
       },
       "locked": {
-        "lastModified": 1797005144,
-        "narHash": "sha256-xbZzjOuqzSjJUA+hO4XAZbt0DmiRuMibpHFBKUcuRus=",
+        "lastModified": 1797255751,
+        "narHash": "sha256-aGHjBzhkhusDXwz00fYwT0aR3ZLgiTnNv648p4syvQM=",
         "owner": "leahevy",
         "repo": "nix-dotfiles",
-        "rev": "dc15baca4122e4b267be64d7b90fed112ae75e16",
+        "rev": "9d77e8be2efb4a5ced1ec300607e661904e82ebe",
         "type": "github"
       },
       "original": {
